@@ -1,0 +1,11 @@
+$1/  8$ & 1.18E+02 &  -- \\
+$1/ 16$ & 2.99E+01 & 1.98 \\
+$1/ 32$ & 7.51E+00 & 1.99 \\
+$1/ 64$ & 1.88E+00 & 2.00 \\
+$1/128$ & 4.71E-01 & 2.00 \\
+======== test2 ========
+ ux = vu*sin(pi*x)*(1-cos(pi*y))
+ uy= vu*(1-cos(2*pi*x))*sin(pi/2*y)
+ p = vp*cos(pi*x)*(1+cos(pi*y))
+ method: LR Postprocessing: 2 index: 2 
+ lmd = 1 mu = 1 alph = 1 c0 = 1 k = 1e-06 vu = 0.1 vp = 1e+04
